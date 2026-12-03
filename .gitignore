@@ -4,3 +4,6 @@ build/
 local.properties
 .tmp/
 *.apk
+.artwork/*
+!.artwork/process_owner_selections.py
+/nexus7.png
